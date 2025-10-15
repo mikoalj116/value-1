@@ -1,0 +1,84 @@
+<html lang="PL">
+    <head>
+        <meta charset="UTF-8">
+        <title>value</title>
+        <style>
+            body{text-align: center;}
+            .output {
+            margin-top: 30px;
+            border-top: 1px solid gray;
+            padding-top: 15px;
+            }
+                
+             textarea {
+            height: 100px;
+             }
+        div {
+            color: black;
+        }
+        .container {
+            width: 600px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 20px;
+            border: 4px solid black;
+            background-color: cadetblue;
+
+        
+        }
+        .footer {
+            background-color: lightblue;
+            padding: 10px;
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-evenly;
+            font-size: 12px;
+            border: 2px solid black;
+        }
+        </style>
+    </head>
+    <body>
+        <form>
+            
+            <div class="container">
+                <div>
+                    <h1>Czy kupisz BMW ?</h1>
+                </div>
+            <div>
+                <label for="tak">tak</label>
+                <select name="1">
+                    <option value="tak">tak</option>
+                    <option value="nie">nie</option>
+                    <option value="nie wiem">nie wiem</option>
+                </select>
+            </div>
+            <div>
+                <label for="dlaczego?">dlaczego ?</label>
+                <select name="1">
+                    <option value="bo tak">bo tak</option>
+                    <option value="bo nie">bo nie</option>
+                    <option value="własny powód">własny powód</option>
+                    
+                </select>
+                <h3>powód proszę podać poniżej</h3>
+                 <label for="powod">powód</label><br>
+        <textarea value="powod" id="powod" name="powod">...</textarea><br>
+        <h3>czy podobał ci się formularz ?</h3>
+                 <div>
+              <input type="checkbox" name="gender" value="male"> tak
+              <input type="checkbox" name="gender" value="female"> tak
+              <input type="checkbox" name="gender" value="other">TAK ale to dużymi literami
+            </div>
+            <div>
+               <input type="reset"> <input type="submit">
+            </div>
+            </div>
+            </div>
+
+        </form>
+        
+          <div class="footer">
+                <h1>;>></h1>
+            </div>
+    </body>
+</html>
